@@ -1,0 +1,21 @@
+name: humanizer-pro
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - writing
+    - remote
+about:
+  title: Humanizer PRO
+  description: Rewrite drafts for clearer, more natural reading in Everyday, Formal, or SEO mode. Powered by Rephrasy.
+  icon: https://raw.githubusercontent.com/khadinakbarlabs/humanizer-pro-mcp/main/assets/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://texthumanizer.pro/mcp
+oauth:
+  - provider: humanizer-pro
+    secret: humanizer-pro.personal_access_token
+    env: HUMANIZER_PRO_PERSONAL_ACCESS_TOKEN
